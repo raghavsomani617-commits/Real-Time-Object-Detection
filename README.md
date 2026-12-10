@@ -50,3 +50,20 @@ Initial image-based object detection completed.
 
 ## Author
 B.Tech Robotics and Artificial Intelligence Engineering Student
+## Real-Time Webcam Detection
+
+The project supports live object detection using a webcam.
+
+### Features
+- Live object detection using YOLO11n
+- Bounding box visualization
+- Total object counting
+- Category-wise object counting
+- FPS monitoring
+
+### Run Locally
+
+```bash
+pip install -r requirements.txt
+python webcam_detection.py
+```
