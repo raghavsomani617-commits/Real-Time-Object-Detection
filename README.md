@@ -67,3 +67,7 @@ The project supports live object detection using a webcam.
 pip install -r requirements.txt
 python webcam_detection.py
 ```
+
+## Webcam Demo
+
+![Live Webcam Object Detection](webcam_demo.jpg)
