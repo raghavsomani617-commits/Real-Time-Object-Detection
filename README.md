@@ -73,8 +73,6 @@ python webcam_detection.py
 
 ## Project Demo
 
-### Real-Time Object Detection
+## 🚀 Neon AI Object Detection Dashboard
 
-![Real-Time Object Detection Demo](object-detection-demo.png)
-
-*Live webcam-based object detection using YOLO with bounding boxes, confidence scores, and object counting.*
+![Neon AI Object Detection Dashboard](Neon%20AI%20Object%20Detection%20Dashboard.png)
