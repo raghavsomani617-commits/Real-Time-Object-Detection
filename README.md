@@ -69,6 +69,7 @@ python webcam_detection.py
 ```
 
 ---
+---
 
 ## Project Demo
 
