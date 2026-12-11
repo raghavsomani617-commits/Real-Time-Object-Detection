@@ -68,6 +68,12 @@ pip install -r requirements.txt
 python webcam_detection.py
 ```
 
-## Webcam Demo
+---
 
-![Live Webcam Object Detection](webcam_demo.jpg)
+## Project Demo
+
+### Real-Time Object Detection
+
+![Real-Time Object Detection Demo](object-detection-demo.png)
+
+*Live webcam-based object detection using YOLO with bounding boxes, confidence scores, and object counting.*
