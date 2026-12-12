@@ -49,6 +49,8 @@ An AI-based computer vision project that detects multiple objects in images usin
 Initial image-based object detection completed.
 
 ## Author
+Raghav Somani
+
 B.Tech Robotics and Artificial Intelligence Engineering Student
 ## Real-Time Webcam Detection
 
